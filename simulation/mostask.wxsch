@@ -1,0 +1,788 @@
+SIMetrixFile type=schematic format=1.0 revision=9
+.Component
+.Schematic
+.SymbolLibrary
+.Symbol
+Attributes format="1.0" revision=9 name="2EDB8259Y_14_67577113" description="2EDB8259Y" catalog="Auto Created Symbols" track=1
+Segment x1=0 y1=0 x2=720 y2=0
+Segment x1=0 y1=1200 x2=0 y2=0
+Segment x1=720 y1=0 x2=720 y2=1200
+Segment x1=-120 y1=240 x2=0 y2=240
+Segment x1=840 y1=240 x2=720 y2=240
+Segment x1=-120 y1=360 x2=0 y2=360
+Segment x1=840 y1=360 x2=720 y2=360
+Segment x1=-120 y1=480 x2=0 y2=480
+Segment x1=840 y1=480 x2=720 y2=480
+Segment x1=-120 y1=600 x2=0 y2=600
+Segment x1=840 y1=600 x2=720 y2=600
+Segment x1=-120 y1=720 x2=0 y2=720
+Segment x1=840 y1=720 x2=720 y2=720
+Segment x1=-120 y1=840 x2=0 y2=840
+Segment x1=840 y1=840 x2=720 y2=840
+Segment x1=-120 y1=960 x2=0 y2=960
+Segment x1=840 y1=960 x2=720 y2=960
+Segment x1=720 y1=1200 x2=0 y2=1200
+Pin name="DISABLE" order=5 x=-120 y=720 visible=1 xlabel=144 ylabel=0 align="LeftBase" rotated=0
+Pin name="GNDA" order=9 x=840 y=360 visible=1 xlabel=-144 ylabel=0 align="RightBase" rotated=0
+Pin name="GNDB" order=12 x=840 y=720 visible=1 xlabel=-144 ylabel=0 align="RightBase" rotated=0
+Pin name="GNDI" order=3 x=-120 y=480 visible=1 xlabel=144 ylabel=0 align="LeftBase" rotated=0
+Pin name="INA" order=1 x=-120 y=240 visible=1 xlabel=144 ylabel=0 align="LeftBase" rotated=0
+Pin name="INB" order=2 x=-120 y=360 visible=1 xlabel=144 ylabel=0 align="LeftBase" rotated=0
+Pin name="OUTA" order=8 x=840 y=240 visible=1 xlabel=-144 ylabel=0 align="RightBase" rotated=0
+Pin name="OUTB" order=11 x=840 y=600 visible=1 xlabel=-144 ylabel=0 align="RightBase" rotated=0
+Pin name="STP_DTC" order=6 x=-120 y=840 visible=1 xlabel=144 ylabel=0 align="LeftBase" rotated=0
+Pin name="TAMB" order=13 x=840 y=840 visible=1 xlabel=-144 ylabel=0 align="RightBase" rotated=0
+Pin name="TJ" order=14 x=840 y=960 visible=1 xlabel=-144 ylabel=0 align="RightBase" rotated=0
+Pin name="VDDA" order=7 x=-120 y=960 visible=1 xlabel=144 ylabel=0 align="LeftBase" rotated=0
+Pin name="VDDB" order=10 x=840 y=480 visible=1 xlabel=-144 ylabel=0 align="RightBase" rotated=0
+Pin name="VDDI" order=4 x=-120 y=600 visible=1 xlabel=144 ylabel=0 align="LeftBase" rotated=0
+Property name="MODEL" value="X" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="U?" autopos=1 normal="Right" rotated="Top" font="Default"
+Property name="VALUE" value="2EDB8259Y" autopos=1 normal="Right" rotated="Top" font="Default"
+.EndSymbol
+.Symbol
+Attributes format="1.0" revision=9 name="dc_source" description="DC Voltage Source" catalog="Sources" track=1
+Segment x1=0 y1=0 x2=0 y2=168
+Segment x1=-120 y1=168 x2=120 y2=168
+Segment x1=-48 y1=216 x2=48 y2=216
+Segment x1=-120 y1=264 x2=120 y2=264
+Segment x1=-48 y1=312 x2=48 y2=312
+Segment x1=0 y1=312 x2=0 y2=480
+Pin name="N" order=2 x=0 y=480 visible=0
+Pin name="P" order=1 x=0 y=0 visible=0
+Property name="MODEL" value="V" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="SIMULATOR" value="DUAL" autopos=0 x=-240 y=780 align="LeftBase" protected=1 visible=0 font="Default"
+Property name="VALUESCRIPT" value="edit_dcsource" autopos=0 x=-240 y=660 align="LeftBase" protected=1 visible=0 font="Default"
+Property name="VALUE" value=5 autopos=1 normal="Right" rotated="Top" font="Default" order=1
+Property name="REF" value="V?" autopos=1 normal="Right" rotated="Bottom" font="Default" order=2
+.EndSymbol
+.Symbol
+Attributes format="1.0" revision=9 name="gnd" description="Ground" catalog="Connections;Terminals" track=1
+Segment x1=0 y1=0 x2=0 y2=120
+Segment x1=-120 y1=120 x2=120 y2=120
+Segment x1=-72 y1=156 x2=72 y2=156
+Segment x1=-24 y1=192 x2=24 y2=192
+Pin name="GND" order=1 x=0 y=0 visible=0
+Property name="netname" value="" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="VALUE" value=0 autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+.EndSymbol
+.Symbol
+Attributes format="1.0" revision=9 name="nmos_sub" description="NMOS 3 terminal" catalog="Semiconductors;MOSFETs (Discrete)" track=1
+FilledPoly x="131,120,120,131,131" y="-35,-35,35,35,-35"
+FilledPoly x="120,131,131,131,131,131,131,131,120,120" y="155,155,120,120,120,119,119,84,84,155"
+FilledPoly x="179,179,133,179,179" y="120,96,120,143,120"
+FilledPoly x="120,131,131,120,120" y="275,275,204,204,275"
+Segment x1=120 y1=-36 x2=132 y2=-36
+Segment x1=120 y1=36 x2=120 y2=-36
+Segment x1=132 y1=-36 x2=132 y2=36
+Segment x1=72 y1=0 x2=72 y2=240
+Segment x1=132 y1=0 x2=240 y2=0
+Segment x1=132 y1=36 x2=120 y2=36
+Segment x1=132 y1=84 x2=120 y2=84
+Segment x1=120 y1=84 x2=120 y2=156
+Segment x1=132 y1=84 x2=132 y2=156
+Segment x1=132 y1=120 x2=180 y2=96
+Segment x1=180 y1=96 x2=180 y2=144
+Segment x1=180 y1=144 x2=132 y2=120
+Segment x1=240 y1=120 x2=180 y2=120
+Segment x1=240 y1=240 x2=240 y2=120
+Segment x1=120 y1=156 x2=132 y2=156
+Segment x1=132 y1=204 x2=120 y2=204
+Segment x1=120 y1=204 x2=120 y2=276
+Segment x1=132 y1=204 x2=132 y2=276
+Segment x1=0 y1=240 x2=72 y2=240
+Segment x1=132 y1=240 x2=240 y2=240
+Segment x1=120 y1=276 x2=132 y2=276
+Pin name="D" order=1 x=240 y=0 visible=0
+Pin name="G" order=2 x=0 y=240 visible=0
+Pin name="S" order=3 x=240 y=240 visible=0
+Property name="MODEL" value="X" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="Q?" autopos=1 normal="Bottom" rotated="Right" font="Default"
+Property name="SHORTPINS" value="1-3" autopos=0 x=-36 y=432 align="LeftTop" visible=0 font="Default"
+Property name="VALUE" value="IRF530" autopos=1 normal="Top" rotated="Right" font="Default"
+.EndSymbol
+.Symbol
+Attributes format="1.0" revision=9 name="res" description="Resistor (Box shape)" catalog="Passives" track=1
+Segment x1=0 y1=90 x2=0 y2=0
+Segment x1=-36 y1=90 x2=36 y2=90
+Segment x1=-36 y1=270 x2=-36 y2=90
+Segment x1=36 y1=90 x2=36 y2=270
+Segment x1=36 y1=270 x2=-36 y2=270
+Segment x1=0 y1=270 x2=0 y2=360
+Pin name="N" order=2 x=0 y=360 visible=0
+Pin name="P" order=1 x=0 y=0 visible=0
+Property name="DECSCRIPT" value="inc_dec_passive 1" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="INCSCRIPT" value="inc_dec_passive 0" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="R" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="R?" autopos=1 normal="Right" rotated="Bottom" font="Default"
+Property name="SIMULATOR" value="DUAL" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="VALUE" value="1K" autopos=1 normal="Right" rotated="Top" font="Default"
+.EndSymbol
+.Symbol
+Attributes format="1.0" revision=9 name="vsrc" description="Fixed Voltage Source" catalog="Sources" track=1
+Arc l=-120 t=120 r=120 b=360 x1=0 y1=360 x2=0 y2=360
+Segment x1=0 y1=0 x2=0 y2=120
+Segment x1=0 y1=156 x2=0 y2=204
+Segment x1=-24 y1=180 x2=24 y2=180
+Segment x1=0 y1=360 x2=0 y2=480
+Pin name="N" order=2 x=0 y=480 visible=0
+Pin name="P" order=1 x=0 y=0 visible=0
+Property name="MODEL" value="V" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="VALUE" value=5 autopos=1 normal="Right" rotated="Top" font="Default" order=1
+Property name="REF" value="V?" autopos=1 normal="Right" rotated="Bottom" font="Default" order=2
+.EndSymbol
+.Symbol
+Attributes format="1.0" revision=9 name="vwave_v2" description="Voltage Waveform" catalog="Sources" track=1
+Arc l=-120 t=120 r=120 b=360 x1=0 y1=360 x2=0 y2=360
+Segment x1=0 y1=0 x2=0 y2=120
+Segment x1=0 y1=156 x2=0 y2=204
+Segment x1=-24 y1=180 x2=24 y2=180
+Segment x1=-48 y1=240 x2=48 y2=240
+Segment x1=-48 y1=300 x2=-48 y2=240
+Segment x1=48 y1=240 x2=48 y2=300
+Segment x1=-60 y1=300 x2=-48 y2=300
+Segment x1=48 y1=300 x2=60 y2=300
+Segment x1=0 y1=360 x2=0 y2=480
+Pin name="N" order=2 x=0 y=480 visible=0
+Pin name="P" order=1 x=0 y=0 visible=0
+Property name="EditLiteralScript" value="edit_vwave_literal" autopos=0 x=-720 y=1020 align="LeftBase" protected=1 visible=0 font="Default"
+Property name="MODEL" value="X" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="SIMPLIS_TEMPLATE" value="<ref> <nodelist> %SOURCE_MODEL% vars: %SIMPLIS_VALUE%" autopos=0 x=-720 y=780 align="LeftBase" protected=1 visible=0 font="Default"
+Property name="SIMPLIS_VALUE" value="_V1=0 _V2=1 _FREQ=10k _DELAY=0 _DRATIOx100=50 _T_RISE=500n _T_FALL=500n _DAMP_COEF=0 _PWIDTH=49.5u _OFF_UNTIL_DELAY=0 _IDLE_IN_POP=0 _USEPHASE=0 _PHASE=0" autopos=0 x=-720 y=840 align="LeftBase" visible=0 font="Default"
+Property name="SIMULATOR" value="DUAL" autopos=0 x=-720 y=960 align="LeftBase" visible=0 font="Default"
+Property name="SOURCE_MODEL" value="SQU_SOURCE" autopos=0 x=-720 y=1080 align="LeftTop" visible=0 font="Default"
+Property name="TEMPLATE" value="<ref> <nodelist> %SOURCE_MODEL% <pinnames> params: %SIMPLIS_VALUE%" autopos=0 x=-720 y=1200 align="LeftTop" protected=1 visible=0 font="Default"
+Property name="VALUESCRIPT" value="edit_wave_v2" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="VITYPE" value="V" autopos=0 x=-720 y=1320 align="LeftTop" protected=1 visible=0 font="Default"
+Property name="REF" value="V?" autopos=1 normal="Right" rotated="Bottom" font="Default" order=1
+.EndSymbol
+.EndSymbolLibrary
+.StyleLibrary
+.EndStyleLibrary
+.Instance
+Attributes name="gnd" type="symbol" selected=0 x=1800 y=2520 orient="N0"
+Property name="guid" value="{6a54072b-590a-4393-ae3e-8ba2c9c74f1c}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="netname" value="" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Netnames pin1=0
+.EndInstance
+.Instance
+Attributes name="nmos_sub" type="symbol" selected=0 x=5880 y=1560 orient="N0"
+Property name="guid" value="{d4dca1ba-d763-4105-beb3-54f3b7ae66f3}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="X" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="Q3" autopos=1 normal="Bottom" rotated="Right" font="Default"
+Property name="SHORTPINS" value="1-3" autopos=0 x=-36 y=432 align="LeftTop" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="value" value="irlr3410" autopos=1 normal="Top" rotated="Right" font="Default"
+Netnames pin1="Q3_D" pin2="R2_P" pin3="Q3_S"
+.EndInstance
+.Instance
+Attributes name="nmos_sub" type="symbol" selected=0 x=5880 y=2160 orient="N0"
+Property name="guid" value="{db78272f-7a4a-446a-8178-5855ec028d0e}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="X" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="Q4" autopos=1 normal="Bottom" rotated="Right" font="Default"
+Property name="SHORTPINS" value="1-3" autopos=0 x=-36 y=432 align="LeftTop" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="value" value="irlr3410" autopos=1 normal="Top" rotated="Right" font="Default"
+Netnames pin1="Q3_S" pin2="Q4_G" pin3="U1_GNDB"
+.EndInstance
+.Instance
+Attributes name="res" type="symbol" selected=0 x=5640 y=2640 orient="N90"
+Property name="guid" value="{f20d3b47-7b32-4bd4-ae09-28b3fbaa64bb}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="R" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="R1" autopos=1 normal="Right" rotated="Bottom" font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="value" value=22 autopos=1 normal="Right" rotated="Top" font="Default"
+Netnames pin1="Q4_G" pin2="U1_OUTB"
+.EndInstance
+.Instance
+Attributes name="res" type="symbol" selected=0 x=5400 y=1200 orient="N90"
+Property name="guid" value="{f20d3b47-7b32-4bd4-ae09-28b3fbaa64bb}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="R" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="R2" autopos=1 normal="Right" rotated="Bottom" font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="value" value=16 autopos=1 normal="Right" rotated="Top" font="Default"
+Netnames pin1="R2_P" pin2="U1_OUTA"
+.EndInstance
+.Instance
+Attributes name="2EDB8259Y_14_67577113" type="symbol" selected=0 x=3600 y=1560 orient="N0"
+Property name="guid" value="{ee8d4a8a-2d59-4fd0-b2c8-57be77af1502}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="X" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="REF" value="U1" autopos=1 normal="Right" rotated="Top" font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="VALUE" value="2EDB8259Y" autopos=1 normal="Right" rotated="Top" font="Default"
+Netnames pin1="V5_P" pin2="V5_P" pin3="V4_N" pin4="V3_P" pin5="V4_N" pin6="V3_P" pin7="U1_VDDA" pin8="U1_OUTA" pin9="Q3_S" pin10="U1_VDDB" pin11="U1_OUTB" pin12="U1_GNDB" pin13="U1_TAMB" pin14="U1_TJ"
+.EndInstance
+.Instance
+Attributes name="vsrc" type="symbol" selected=0 x=4680 y=1440 orient="N0"
+Property name="guid" value="{6a189cfb-377c-461f-b411-701c012269bc}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="V" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="value" value=12 autopos=1 normal="Right" rotated="Top" font="Default" order=1
+Property name="REF" value="V1" autopos=1 normal="Right" rotated="Bottom" font="Default" order=2
+Netnames pin1="U1_VDDA" pin2="Q3_S"
+.EndInstance
+.Instance
+Attributes name="vsrc" type="symbol" selected=0 x=5040 y=2040 orient="N0"
+Property name="guid" value="{f86c4665-6c6c-44ec-87ba-cb0da03acec9}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="V" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="value" value=12 autopos=1 normal="Right" rotated="Top" font="Default" order=1
+Property name="REF" value="V2" autopos=1 normal="Right" rotated="Bottom" font="Default" order=2
+Netnames pin1="U1_VDDB" pin2="U1_GNDB"
+.EndInstance
+.Instance
+Attributes name="dc_source" type="symbol" selected=0 x=2520 y=2160 orient="N0"
+Property name="guid" value="{12db4a97-6b26-4150-bee3-6aab8869b3e3}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="V" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="Value" value=12 autopos=1 normal="Right" rotated="Top" font="Default" order=1
+Property name="REF" value="V3" autopos=1 normal="Right" rotated="Bottom" font="Default" order=2
+Netnames pin1="V3_P" pin2="V4_N"
+.EndInstance
+.Instance
+Attributes name="vsrc" type="symbol" selected=0 x=3000 y=3000 orient="N90"
+Property name="guid" value="{3bf24da9-5107-4cd0-8901-b1fba01f7710}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="V" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="value" value=24 autopos=1 normal="Right" rotated="Top" font="Default" order=1
+Property name="REF" value="V4" autopos=1 normal="Right" rotated="Bottom" font="Default" order=2
+Netnames pin1="U1_TAMB" pin2="V4_N"
+.EndInstance
+.Instance
+Attributes name="vwave_v2" type="symbol" selected=0 x=1440 y=1800 orient="N0"
+Property name="guid" value="{5e043cc1-6a62-447b-9929-f68a7458168f}" autopos=1 normal="Left" rotated="Left" protected=1 visible=0 font="Default"
+Property name="MODEL" value="X" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="SIMPLIS_VALUE" value="_V1=0 _V2=5 _FREQ=100k _DELAY=0 _DRATIOx100=50 _T_RISE=10n _T_FALL=10n _DAMP_COEF=0 _PWIDTH=4.99u _OFF_UNTIL_DELAY=0 _IDLE_IN_POP=1 _USEPHASE=0 _PHASE=0 _SHOWPARAMS=0" autopos=0 x=-720 y=840 align="LeftBase" visible=0 font="Default"
+Property name="SIMULATOR" value="DUAL" autopos=0 x=-720 y=960 align="LeftBase" visible=0 font="Default"
+Property name="SOURCE_MODEL" value="SQU_SOURCE" autopos=0 x=-720 y=1080 align="LeftTop" visible=0 font="Default"
+Property name="StyleNormal" value="DefaultInstance" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="StyleSelected" value="DefaultSelected" autopos=1 normal="Left" rotated="Left" visible=0 font="Default"
+Property name="VISPROP" value="SQUARE\nV1=0\nV2=5\nFREQ=100k\nDELAY=0" autopos=1 normal="Left" rotated="Bottom" visible=0 font="Default"
+Property name="REF" value="V5" autopos=1 normal="Right" rotated="Bottom" font="Default" order=1
+Netnames pin1="V5_P" pin2=0
+.EndInstance
+Wire net="Q3_D" branch="+:Q3#D" x1=480 y1=480 x2=6120 y2=480
+.Wire
+Attributes x1=480 y1=480 x2=6120 y2=480
+Property name="BranchFormula" value="+:Q3#D" visible=0
+Property name="NetName" value="Q3_D" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="" x1=720 y1=3720 x2=720 y2=3840
+.Wire
+Attributes x1=720 y1=3720 x2=720 y2=3840
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="" x1=720 y1=3720 x2=6120 y2=3720
+.Wire
+Attributes x1=720 y1=3720 x2=6120 y2=3720
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V5_P" branch="+:V5#P" x1=1440 y1=1680 x2=1440 y2=1800
+.Wire
+Attributes x1=1440 y1=1680 x2=1440 y2=1800
+Property name="BranchFormula" value="+:V5#P" visible=0
+Property name="NetName" value="V5_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V5_P" branch="+:U1#INA+:U1#INB" x1=1440 y1=1680 x2=1680 y2=1680
+.Wire
+Attributes x1=1440 y1=1680 x2=1680 y2=1680
+Property name="BranchFormula" value="+:U1#INA+:U1#INB" visible=0
+Property name="NetName" value="V5_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net=0 branch="-:V5#N" x1=1440 y1=2280 x2=1440 y2=2400
+.Wire
+Attributes x1=1440 y1=2280 x2=1440 y2=2400
+Property name="BranchFormula" value="-:V5#N" visible=0
+Property name="NetName" value=0 visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net=0 branch="-:V5#N" x1=1440 y1=2400 x2=1800 y2=2400
+.Wire
+Attributes x1=1440 y1=2400 x2=1800 y2=2400
+Property name="BranchFormula" value="-:V5#N" visible=0
+Property name="NetName" value=0 visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V5_P" branch="+:U1#INA+:U1#INB" x1=1680 y1=1680 x2=1680 y2=1800
+.Wire
+Attributes x1=1680 y1=1680 x2=1680 y2=1800
+Property name="BranchFormula" value="+:U1#INA+:U1#INB" visible=0
+Property name="NetName" value="V5_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V5_P" branch="+:U1#INB" x1=1680 y1=1800 x2=1680 y2=1920
+.Wire
+Attributes x1=1680 y1=1800 x2=1680 y2=1920
+Property name="BranchFormula" value="+:U1#INB" visible=0
+Property name="NetName" value="V5_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V5_P" branch="+:U1#INA" x1=1680 y1=1800 x2=3480 y2=1800
+.Wire
+Attributes x1=1680 y1=1800 x2=3480 y2=1800
+Property name="BranchFormula" value="+:U1#INA" visible=0
+Property name="NetName" value="V5_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V5_P" branch="+:U1#INB" x1=1680 y1=1920 x2=3480 y2=1920
+.Wire
+Attributes x1=1680 y1=1920 x2=3480 y2=1920
+Property name="BranchFormula" value="+:U1#INB" visible=0
+Property name="NetName" value="V5_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net=0 branch="-:V5#N" x1=1800 y1=2400 x2=1800 y2=2520
+.Wire
+Attributes x1=1800 y1=2400 x2=1800 y2=2520
+Property name="BranchFormula" value="-:V5#N" visible=0
+Property name="NetName" value=0 visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="-:U1#GNDI" x1=2160 y1=2040 x2=2160 y2=2760
+.Wire
+Attributes x1=2160 y1=2040 x2=2160 y2=2760
+Property name="BranchFormula" value="-:U1#GNDI" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="+:U1#GNDI" x1=2160 y1=2040 x2=3480 y2=2040
+.Wire
+Attributes x1=2160 y1=2040 x2=3480 y2=2040
+Property name="BranchFormula" value="+:U1#GNDI" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="" x1=2160 y1=2760 x2=2400 y2=2760
+.Wire
+Attributes x1=2160 y1=2760 x2=2400 y2=2760
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="+:V4#N" x1=2400 y1=2760 x2=2400 y2=3000
+.Wire
+Attributes x1=2400 y1=2760 x2=2400 y2=3000
+Property name="BranchFormula" value="+:V4#N" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="" x1=2400 y1=2760 x2=2520 y2=2760
+.Wire
+Attributes x1=2400 y1=2760 x2=2520 y2=2760
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="+:V4#N" x1=2400 y1=3000 x2=2520 y2=3000
+.Wire
+Attributes x1=2400 y1=3000 x2=2520 y2=3000
+Property name="BranchFormula" value="+:V4#N" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V3_P" branch="-:V3#P" x1=2520 y1=2160 x2=3120 y2=2160
+.Wire
+Attributes x1=2520 y1=2160 x2=3120 y2=2160
+Property name="BranchFormula" value="-:V3#P" visible=0
+Property name="NetName" value="V3_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="-:V3#N" x1=2520 y1=2640 x2=2520 y2=2760
+.Wire
+Attributes x1=2520 y1=2640 x2=2520 y2=2760
+Property name="BranchFormula" value="-:V3#N" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="" x1=2520 y1=2760 x2=2880 y2=2760
+.Wire
+Attributes x1=2520 y1=2760 x2=2880 y2=2760
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="-:U1#DISABLE" x1=2880 y1=2280 x2=2880 y2=2760
+.Wire
+Attributes x1=2880 y1=2280 x2=2880 y2=2760
+Property name="BranchFormula" value="-:U1#DISABLE" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="+:U1#DISABLE" x1=2880 y1=2280 x2=3480 y2=2280
+.Wire
+Attributes x1=2880 y1=2280 x2=3480 y2=2280
+Property name="BranchFormula" value="+:U1#DISABLE" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V4_N" branch="" x1=2880 y1=2760 x2=3120 y2=2760
+.Wire
+Attributes x1=2880 y1=2760 x2=3120 y2=2760
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="V4_N" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TAMB" branch="" x1=2880 y1=3240 x2=2880 y2=3360
+.Wire
+Attributes x1=2880 y1=3240 x2=2880 y2=3360
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_TAMB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TAMB" branch="" x1=2880 y1=3240 x2=3240 y2=3240
+.Wire
+Attributes x1=2880 y1=3240 x2=3240 y2=3240
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_TAMB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TAMB" branch="-:V4#P" x1=3000 y1=3000 x2=3240 y2=3000
+.Wire
+Attributes x1=3000 y1=3000 x2=3240 y2=3000
+Property name="BranchFormula" value="-:V4#P" visible=0
+Property name="NetName" value="U1_TAMB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V3_P" branch="+:U1#STP_DTC" x1=3120 y1=2160 x2=3120 y2=2400
+.Wire
+Attributes x1=3120 y1=2160 x2=3120 y2=2400
+Property name="BranchFormula" value="+:U1#STP_DTC" visible=0
+Property name="NetName" value="V3_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V3_P" branch="+:U1#VDDI" x1=3120 y1=2160 x2=3480 y2=2160
+.Wire
+Attributes x1=3120 y1=2160 x2=3480 y2=2160
+Property name="BranchFormula" value="+:U1#VDDI" visible=0
+Property name="NetName" value="V3_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="V3_P" branch="+:U1#STP_DTC" x1=3120 y1=2400 x2=3480 y2=2400
+.Wire
+Attributes x1=3120 y1=2400 x2=3480 y2=2400
+Property name="BranchFormula" value="+:U1#STP_DTC" visible=0
+Property name="NetName" value="V3_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TAMB" branch="-:V4#P" x1=3240 y1=3000 x2=3240 y2=3240
+.Wire
+Attributes x1=3240 y1=3000 x2=3240 y2=3240
+Property name="BranchFormula" value="-:V4#P" visible=0
+Property name="NetName" value="U1_TAMB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TAMB" branch="" x1=3240 y1=3240 x2=4680 y2=3240
+.Wire
+Attributes x1=3240 y1=3240 x2=4680 y2=3240
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_TAMB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_VDDA" branch="+:U1#VDDA" x1=3360 y1=1320 x2=3360 y2=2520
+.Wire
+Attributes x1=3360 y1=1320 x2=3360 y2=2520
+Property name="BranchFormula" value="+:U1#VDDA" visible=0
+Property name="NetName" value="U1_VDDA" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_VDDA" branch="+:V1#P" x1=3360 y1=1320 x2=4680 y2=1320
+.Wire
+Attributes x1=3360 y1=1320 x2=4680 y2=1320
+Property name="BranchFormula" value="+:V1#P" visible=0
+Property name="NetName" value="U1_VDDA" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_VDDA" branch="+:U1#VDDA" x1=3360 y1=2520 x2=3480 y2=2520
+.Wire
+Attributes x1=3360 y1=2520 x2=3480 y2=2520
+Property name="BranchFormula" value="+:U1#VDDA" visible=0
+Property name="NetName" value="U1_VDDA" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_OUTA" branch="-:U1#OUTA" x1=4440 y1=1800 x2=4560 y2=1800
+.Wire
+Attributes x1=4440 y1=1800 x2=4560 y2=1800
+Property name="BranchFormula" value="-:U1#OUTA" visible=0
+Property name="NetName" value="U1_OUTA" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="Q3_S" branch="-:U1#GNDA" x1=4440 y1=1920 x2=4680 y2=1920
+.Wire
+Attributes x1=4440 y1=1920 x2=4680 y2=1920
+Property name="BranchFormula" value="-:U1#GNDA" visible=0
+Property name="NetName" value="Q3_S" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_VDDB" branch="-:U1#VDDB" x1=4440 y1=2040 x2=5040 y2=2040
+.Wire
+Attributes x1=4440 y1=2040 x2=5040 y2=2040
+Property name="BranchFormula" value="-:U1#VDDB" visible=0
+Property name="NetName" value="U1_VDDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_OUTB" branch="-:U1#OUTB" x1=4440 y1=2160 x2=5280 y2=2160
+.Wire
+Attributes x1=4440 y1=2160 x2=5280 y2=2160
+Property name="BranchFormula" value="-:U1#OUTB" visible=0
+Property name="NetName" value="U1_OUTB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="-:U1#GNDB" x1=4440 y1=2280 x2=4920 y2=2280
+.Wire
+Attributes x1=4440 y1=2280 x2=4920 y2=2280
+Property name="BranchFormula" value="-:U1#GNDB" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TAMB" branch="-:U1#TAMB" x1=4440 y1=2400 x2=4680 y2=2400
+.Wire
+Attributes x1=4440 y1=2400 x2=4680 y2=2400
+Property name="BranchFormula" value="-:U1#TAMB" visible=0
+Property name="NetName" value="U1_TAMB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TJ" branch="-:U1#TJ" x1=4440 y1=2520 x2=4560 y2=2520
+.Wire
+Attributes x1=4440 y1=2520 x2=4560 y2=2520
+Property name="BranchFormula" value="-:U1#TJ" visible=0
+Property name="NetName" value="U1_TJ" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_OUTA" branch="+:U1#OUTA" x1=4560 y1=1200 x2=4560 y2=1800
+.Wire
+Attributes x1=4560 y1=1200 x2=4560 y2=1800
+Property name="BranchFormula" value="+:U1#OUTA" visible=0
+Property name="NetName" value="U1_OUTA" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_OUTA" branch="+:R2#N" x1=4560 y1=1200 x2=5040 y2=1200
+.Wire
+Attributes x1=4560 y1=1200 x2=5040 y2=1200
+Property name="BranchFormula" value="+:R2#N" visible=0
+Property name="NetName" value="U1_OUTA" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_VDDA" branch="+:V1#P" x1=4680 y1=1320 x2=4680 y2=1440
+.Wire
+Attributes x1=4680 y1=1320 x2=4680 y2=1440
+Property name="BranchFormula" value="+:V1#P" visible=0
+Property name="NetName" value="U1_VDDA" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="Q3_S" branch="-:V1#N-:U1#GNDA" x1=4680 y1=1920 x2=6120 y2=1920
+.Wire
+Attributes x1=4680 y1=1920 x2=6120 y2=1920
+Property name="BranchFormula" value="-:V1#N-:U1#GNDA" visible=0
+Property name="NetName" value="Q3_S" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_TAMB" branch="-:U1#TAMB" x1=4680 y1=2400 x2=4680 y2=3240
+.Wire
+Attributes x1=4680 y1=2400 x2=4680 y2=3240
+Property name="BranchFormula" value="-:U1#TAMB" visible=0
+Property name="NetName" value="U1_TAMB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="-:U1#GNDB" x1=4920 y1=2280 x2=4920 y2=2520
+.Wire
+Attributes x1=4920 y1=2280 x2=4920 y2=2520
+Property name="BranchFormula" value="-:U1#GNDB" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="" x1=4920 y1=2520 x2=4920 y2=3120
+.Wire
+Attributes x1=4920 y1=2520 x2=4920 y2=3120
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="+:V2#N" x1=4920 y1=2520 x2=5040 y2=2520
+.Wire
+Attributes x1=4920 y1=2520 x2=5040 y2=2520
+Property name="BranchFormula" value="+:V2#N" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="" x1=4920 y1=3120 x2=6120 y2=3120
+.Wire
+Attributes x1=4920 y1=3120 x2=6120 y2=3120
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_VDDB" branch="-:V2#P-:U1#VDDB" x1=5040 y1=2040 x2=5400 y2=2040
+.Wire
+Attributes x1=5040 y1=2040 x2=5400 y2=2040
+Property name="BranchFormula" value="-:V2#P-:U1#VDDB" visible=0
+Property name="NetName" value="U1_VDDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_OUTB" branch="+:R1#N" x1=5280 y1=2160 x2=5280 y2=2640
+.Wire
+Attributes x1=5280 y1=2160 x2=5280 y2=2640
+Property name="BranchFormula" value="+:R1#N" visible=0
+Property name="NetName" value="U1_OUTB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="R2_P" branch="-:R2#P" x1=5400 y1=1200 x2=5760 y2=1200
+.Wire
+Attributes x1=5400 y1=1200 x2=5760 y2=1200
+Property name="BranchFormula" value="-:R2#P" visible=0
+Property name="NetName" value="R2_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="Q4_G" branch="-:R1#P" x1=5640 y1=2640 x2=5880 y2=2640
+.Wire
+Attributes x1=5640 y1=2640 x2=5880 y2=2640
+Property name="BranchFormula" value="-:R1#P" visible=0
+Property name="NetName" value="Q4_G" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="R2_P" branch="+:Q3#G" x1=5760 y1=1200 x2=5760 y2=1800
+.Wire
+Attributes x1=5760 y1=1200 x2=5760 y2=1800
+Property name="BranchFormula" value="+:Q3#G" visible=0
+Property name="NetName" value="R2_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="R2_P" branch="+:Q3#G" x1=5760 y1=1800 x2=5880 y2=1800
+.Wire
+Attributes x1=5760 y1=1800 x2=5880 y2=1800
+Property name="BranchFormula" value="+:Q3#G" visible=0
+Property name="NetName" value="R2_P" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="Q4_G" branch="-:Q4#G" x1=5880 y1=2400 x2=5880 y2=2640
+.Wire
+Attributes x1=5880 y1=2400 x2=5880 y2=2640
+Property name="BranchFormula" value="-:Q4#G" visible=0
+Property name="NetName" value="Q4_G" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="Q3_D" branch="+:Q3#D" x1=6120 y1=480 x2=6120 y2=1560
+.Wire
+Attributes x1=6120 y1=480 x2=6120 y2=1560
+Property name="BranchFormula" value="+:Q3#D" visible=0
+Property name="NetName" value="Q3_D" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="Q3_S" branch="-:Q3#S" x1=6120 y1=1800 x2=6120 y2=1920
+.Wire
+Attributes x1=6120 y1=1800 x2=6120 y2=1920
+Property name="BranchFormula" value="-:Q3#S" visible=0
+Property name="NetName" value="Q3_S" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="Q3_S" branch="+:Q4#D" x1=6120 y1=1920 x2=6120 y2=2160
+.Wire
+Attributes x1=6120 y1=1920 x2=6120 y2=2160
+Property name="BranchFormula" value="+:Q4#D" visible=0
+Property name="NetName" value="Q3_S" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="-:Q4#S" x1=6120 y1=2400 x2=6120 y2=3120
+.Wire
+Attributes x1=6120 y1=2400 x2=6120 y2=3120
+Property name="BranchFormula" value="-:Q4#S" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Wire net="U1_GNDB" branch="" x1=6120 y1=3120 x2=6120 y2=3720
+.Wire
+Attributes x1=6120 y1=3120 x2=6120 y2=3720
+Property name="BranchFormula" value="" visible=0
+Property name="NetName" value="U1_GNDB" visible=0
+Property name="StyleNormal" value="DefaultWire" visible=0
+Property name="StyleSelected" value="DefaultSelected" visible=0
+.EndWire
+Text value=".simulator SIMETRIX\n.tran 1m\n.simulator DEFAULT\n"
+LicenseInfo version="9.20j" feats="Basic|Advanced|SIMPLIS_IF|Demo|Schematic|Intro|Multistep|Monte|Sim" serial="unknown" user="unknown" code="unknown" binarch="x64" system="WINNT/10.0/x64/25463480320/10/1/16/1753208492" product="Elements"
+SimulatorMode value="simetrix"
+View x=0 y=0 snapgrid=120 offsetx=485 offsety=0 zoomlevel=31 zoom=9
+Property name="CreateProduct" value="Elements" type="value"
+Property name="GUID" value="{82fc12bc-f5f0-4e76-8082-bd5fa1e19719}" type="value"
+Property name="UserVersion" value=1 type="value"
+Property name="WriteLog" value="1/1/6660/6660" type="value"
+.EndSchematic
+.EndComponent
